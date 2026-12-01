@@ -1,0 +1,21 @@
+# Hệ điều hành và trình soạn thảo
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Biến môi trường và cấu hình cục bộ
+.env
+.env.*
+!.env.example
+*.local
+
+# Dependency, bản build và báo cáo kiểm thử
+node_modules/
+dist/
+build/
+coverage/
+
+# File log
+*.log
